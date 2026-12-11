@@ -19,7 +19,6 @@
       "Bash(git branch:*)",
       "Bash(git push:*)",
       "Bash(kill:*)",
-      "Bash(ssh root@65.21.253.18 \"cd /var/www/syllabus-checker && git pull origin main && systemctl restart syllabus-checker\")",
       "Bash(curl:*)",
       "Bash(echo $ANTHROPIC_API_KEY)",
       "Bash(ps:*)",
